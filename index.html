@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nails Bydrindrin | Seregno</title>
+    <style>
+        :root {
+            --primary: #2c2c2c;
+            --accent: #e89ab4;
+            --accent-light: #fff0f5;
+            --white: #FFFFFF;
+            --light: #f8f6fa;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            color: var(--primary);
+            background: var(--light);
+            line-height: 1.6;
+        }
+        header {
+            background: white;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .header-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 1.2rem 2.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo img { height: 70px; width: auto; }
+        .call-btn {
+            padding: 0.8rem 2rem;
+            background: var(--accent);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+        }
+        .hero {
+            background: linear-gradient(135deg, var(--accent-light) 0%, #fffaf5 100%);
+            padding: 6rem 2rem 4rem;
+        }
+        .hero-content {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: center;
+        }
+        .hero-text h1 {
+            font-size: 3.4rem;
+            font-weight: 300;
+            line-height: 1.1;
+        }
+        .hero-text h1 strong { color: var(--accent); font-weight: 700; }
+        .hero-image {
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 25px 60px rgba(0,0,0,0.18);
+        }
+        .hero-image img { width: 100%; display: block; }
+
+        .info {
+            padding: 7rem 2rem;
+            background: white;
+        }
+        .info-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+        }
+        .btn {
+            padding: 1.1rem 2.6rem;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn-primary {
+            background: var(--accent);
+            color: white;
+        }
+        .whatsapp-bubble {
+            position: fixed;
+            bottom: 35px;
+            right: 35px;
+            width: 70px;
+            height: 70px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 35px rgba(37,211,102,0.4);
+            z-index: 1000;
+        }
+        footer {
+            background: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 2.8rem;
+            font-size: 0.95rem;
+        }
+        @media (max-width: 768px) {
+            .hero-content, .info-container { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="logo">
+
+            </div>
+            <a href="tel:+393520549711" class="call-btn">Chiama Ora</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p style="color: var(--accent); font-weight: 600; letter-spacing: 2px;">NAIL SALON</p>
+                <h1><strong>Nails Bydrindrin</strong></h1>
+                <p style="font-size: 1.3rem; margin: 1.5rem 0;">Pedicure Russa • Manicure Russa • Copertura Base Gel • Ricostruzione</p>
+                <p>Via Ugo Foscolo 34, Seregno (MB)</p>
+                <div style="margin-top: 2.5rem;">
+                    <a href="tel:+393520549711" class="btn btn-primary">Chiama Ora</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://i.imgur.com/RXDuQuv.png" alt="Nails Bydrindrin">
+            </div>
+        </div>
+    </section>
+
+    <section class="info">
+        <div class="info-container">
+            <div>
+                <h2>Benvenuti da <strong>Nails Bydrindrin</strong></h2>
+                <p style="margin-top: 1.5rem;">Specialisti in tecniche russe per mani e piedi perfetti.</p>
+                <p style="margin-top: 1.5rem;"><strong>Telefono / WhatsApp:</strong> 352 054 9711</p>
+            </div>
+            <div>
+                <a href="https://wa.me/393520549711?text=Ciao%20Nails%20Bydrindrin%2C%20vorrei%20prenotare" class="btn btn-primary">Scrivi su WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <a href="https://wa.me/393520549711?text=Ciao%20Nails%20Bydrindrin" class="whatsapp-bubble" title="WhatsApp">💬</a>
+
+    <footer>
+        <p>&copy; 2026 Nails Bydrindrin. Tutti i diritti riservati. | Via Ugo Foscolo 34, Seregno</p>
+    </footer>
+
+</body>
+</html>
